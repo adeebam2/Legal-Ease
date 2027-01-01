@@ -1,0 +1,13 @@
+"IPC1": {
+  "full_name": "Indian Penal Code, 1860",
+  "definition": "The Indian Penal Code (IPC) is the official criminal code of India, which covers all substantive aspects of criminal law. It defines various crimes and prescribes punishments for them, ensuring public order, justice, and the rule of law.",
+  "penalty": "The IPC includes a wide range of penalties depending on the offence. These range from simple fines and short-term imprisonment to life imprisonment and the death penalty for the most serious crimes like murder, rape, and waging war against the state.",
+  "relevant_sections": [
+    "Section 4", "Section 5", "Section 14", "Section 17",
+    "Section 40", "Section 75", "Section 99", "Section 153A",
+    "Section 154", "Section 161", "Section 182", "Section 224",
+    "Section 225A", "Section 239", "Section 247", "Section 293",
+    "Section 294", "Section 326A", "Section 352", "Section 370",
+    "Section 375", "Section 376", "Section 376A", "Section 505"
+  ]
+}
